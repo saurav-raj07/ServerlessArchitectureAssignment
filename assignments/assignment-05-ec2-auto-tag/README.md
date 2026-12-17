@@ -20,3 +20,11 @@ Create an EventBridge rule for EC2 instance state changes with `detail.state` eq
 ## Evidence to capture
 
 Capture the EventBridge invocation log and the EC2 console showing `ManagedBy=ServerlessAssignment` and the generated launch-date tag.
+
+## Evidence collected
+
+### 1. Lambda creation form
+
+The AWS Lambda creation form was configured for a Python 3.14 function named `serverless_assignment5_auto_tags`. The screenshot records the initial setup before the function is created.
+
+![Assignment 5 Lambda creation form](../../screenshots/assignment-05-01-lambda-create-form.png)
