@@ -1,10 +1,10 @@
 # Serverless Architecture Assignment
 
-This repository contains Python AWS Lambda and Boto3 implementations for the serverless architecture assignment.
+This repository contains Python AWS Lambda and Boto3 implementations for five selected exercises from the serverless architecture assignment.
 
 ## Assignment scope
 
-The brief requires any four of the ten exercises. Each exercise will be kept self-contained under `assignments/` with:
+The brief requires any four exercises. We are completing five. Each exercise is self-contained under `assignments/` with:
 
 - Lambda source code
 - a least-privilege IAM policy draft
@@ -13,16 +13,11 @@ The brief requires any four of the ten exercises. Each exercise will be kept sel
 
 ## Planned exercises
 
-1. EC2 instance start/stop automation
-2. S3 cleanup for objects older than 30 days
 3. Detection of unencrypted S3 buckets
-4. EBS snapshot creation and retention cleanup
 5. EC2 auto-tagging on launch
-6. AWS billing threshold alerts with SNS
-7. DynamoDB item-change alerts with SNS
 8. Review sentiment analysis with Amazon Comprehend
-9. S3 archival to Glacier
-10. ELB 5xx spike alerts with SNS
+14. EC2 state-change alerts with SNS
+19. ELB target health checker with SNS
 
 ## Repository layout
 
@@ -30,6 +25,15 @@ The brief requires any four of the ten exercises. Each exercise will be kept sel
 assignments/   Lambda implementations, tests, and per-assignment notes
 docs/          consolidated setup, testing, and evidence documentation
 screenshots/   screenshots captured during AWS testing
+```
+
+## Local verification
+
+The handlers are written so their AWS clients can be mocked locally. Install the development dependency and run the test suite with:
+
+```bash
+python3 -m pip install -r requirements-dev.txt
+python3 -m unittest discover -s assignments -p 'test_*.py'
 ```
 
 ## Safety
