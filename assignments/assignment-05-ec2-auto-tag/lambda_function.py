@@ -19,6 +19,7 @@ def lambda_handler(event, context):
     ec2 = boto3.client("ec2")
     tags = [
         {"Key": "ManagedBy", "Value": "ServerlessAssignment"},
+        {"Key": "AssigmentBy", "Value": "HeroVired"},
         {"Key": os.environ.get("DATE_TAG_KEY", "LaunchDate"), "Value": datetime.now(timezone.utc).date().isoformat()},
     ]
     ec2.create_tags(Resources=[instance_id], Tags=tags)
