@@ -5,7 +5,7 @@
       "Sid": "PublishStateAlert",
       "Effect": "Allow",
       "Action": ["sns:Publish"],
-      "Resource": "arn:aws:sns:*:*:serverless-ec2-state-alerts"
+      "Resource": "arn:aws:sns:ap-southeast-2:664683969939:serverless-assignment14-ec2-state-alerts"
     }
   ]
 }
