@@ -121,19 +121,61 @@ The original `Name` tag remained unchanged.
 
 ## Evidence
 
-All evidence images are stored in the [`evidence`](./evidence/) folder.
+All evidence images are stored in the [`evidence`](./evidence/) folder and embedded below so they appear directly in the README preview.
 
-| Image | Evidence description |
-|---|---|
-| [Image1.png](./evidence/Image1.png) | Initial EC2 instance `travelMemoryapp1`, including instance ID and existing tags. |
-| [Image2.png](./evidence/Image2.png) | Lambda function `assignment5-autotagEc2`, deployed Python code, and EventBridge connection. |
-| [Image3.png](./evidence/Image3.png) | Enabled EventBridge rule `autotagEC2` and its EC2 `running` event pattern. |
-| [Image4.png](./evidence/Image4.png) | Successful Lambda test event `mytest`, response, and log output. |
-| [Image5.png](./evidence/Image5.png) | CloudWatch log events showing multiple EC2 tagging invocations. |
-| [Image6.png](./evidence/Image6.png) | EC2 tags confirmed on `travelMemoryapp1`. |
-| [Image7.png](./evidence/Image7.png) | Second test instance `testInstance02` before the automated tags were applied. |
-| [Image8.png](./evidence/Image8.png) | CloudWatch log showing the second test instance being tagged. |
-| [Image9.png](./evidence/Image9.png) | EC2 tags confirmed on `testInstance02`. |
+### 1. Initial EC2 instance
+
+`travelMemoryapp1`, including its instance ID and existing tags.
+
+![Initial EC2 instance](./evidence/Image1.png)
+
+### 2. Lambda function and deployed code
+
+Lambda function `assignment5-autotagEc2`, deployed Python code, and EventBridge connection.
+
+![Lambda function and deployed code](./evidence/Image2.png)
+
+### 3. EventBridge rule
+
+Enabled rule `autotagEC2` and its EC2 `running` event pattern.
+
+![EventBridge rule](./evidence/Image3.png)
+
+### 4. Successful Lambda test
+
+Saved test event `mytest`, successful response, and Lambda log output.
+
+![Successful Lambda test](./evidence/Image4.png)
+
+### 5. CloudWatch logs
+
+CloudWatch log events showing multiple EC2 tagging invocations.
+
+![CloudWatch logs](./evidence/Image5.png)
+
+### 6. Tags on the first EC2 instance
+
+Tags confirmed on `travelMemoryapp1`.
+
+![Tags on travelMemoryapp1](./evidence/Image6.png)
+
+### 7. Second test instance before tagging
+
+`testInstance02` before the automated tags were applied.
+
+![Second test instance before tagging](./evidence/Image7.png)
+
+### 8. Second instance CloudWatch log
+
+CloudWatch log showing the second test instance being tagged.
+
+![Second instance CloudWatch log](./evidence/Image8.png)
+
+### 9. Tags on the second EC2 instance
+
+Tags confirmed on `testInstance02`.
+
+![Tags on testInstance02](./evidence/Image9.png)
 
 ## IAM policy
 
