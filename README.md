@@ -13,6 +13,11 @@ The assignment required four exercises. I completed the following four:
 
 All AWS testing was completed in the `ap-southeast-2` Region.
 
+## Repository details
+
+- GitHub repository: [ServerlessArchitectureAssignment](https://github.com/saurav-raj07/ServerlessArchitectureAssignment)
+- Branch: `main`
+
 ## Proof of completion
 
 Each completed assignment has its own README with the steps I followed, the AWS resource names, the code used, and screenshots from the successful tests.
