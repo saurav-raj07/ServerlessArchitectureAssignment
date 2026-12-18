@@ -199,6 +199,25 @@ The assignment was completed successfully:
 - The tags were visible in the EC2 console.
 - The Lambda invocations and tag operations were recorded in CloudWatch Logs.
 
+## Local test verification
+
+I also tested the Lambda handler locally. macOS did not allow me to install Python packages globally because the system Python environment is externally managed, so I created a project virtual environment instead.
+
+From the repository root, I ran:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements-dev.txt
+python -m unittest 'assignments.assignment-05-ec2-auto-tag.test_lambda_function'
+```
+
+The Assignment 5 test completed successfully. After testing, the virtual environment can be left with:
+
+```bash
+deactivate
+```
+
 ## Cleanup
 
 The second EC2 instance was created only for testing. I should stop or terminate it after collecting the evidence so that it does not continue to incur charges. The EventBridge rule and Lambda function can also be disabled or deleted after the assignment is submitted.
